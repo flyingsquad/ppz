@@ -1,0 +1,17 @@
+2026/12/31-16:05:30.340 17e0 Recovering log #35
+2026/12/31-16:05:30.340 17e0 Level-0 table #37: started
+2026/12/31-16:05:30.343 17e0 Level-0 table #37: 4624 bytes OK
+2026/12/31-16:05:30.345 17e0 Delete type=0 #35
+2026/12/31-16:05:30.345 17e0 Delete type=3 #34
+2026/12/31-16:05:36.077 5460 Level-0 table #40: started
+2026/12/31-16:05:36.077 5460 Level-0 table #40: 0 bytes OK
+2026/12/31-16:05:36.078 5460 Delete type=0 #38
+2026/12/31-16:05:36.078 5460 Manual compaction at level-0 from '!items!0mYIQIzD4w3zBodj' @ 72057594037927935 : 1 .. '!items.effects!C8kwgHOuNhTx85DJ.ybRpNmL6VANLIC59' @ 0 : 0; will stop at '!items!wf5GvDVQAOPxnFFk' @ 78 : 1
+2026/12/31-16:05:36.078 5460 Compacting 2@0 + 1@1 files
+2026/12/31-16:05:36.084 5460 Generated table #41@0: 59 keys, 37721 bytes
+2026/12/31-16:05:36.084 5460 Compacted 2@0 + 1@1 files => 37721 bytes
+2026/12/31-16:05:36.084 5460 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/31-16:05:36.084 5460 Delete type=2 #20
+2026/12/31-16:05:36.084 5460 Delete type=2 #28
+2026/12/31-16:05:36.084 5460 Delete type=2 #37
+2026/12/31-16:05:36.084 5460 Manual compaction at level-0 from '!items!wf5GvDVQAOPxnFFk' @ 78 : 1 .. '!items.effects!C8kwgHOuNhTx85DJ.ybRpNmL6VANLIC59' @ 0 : 0; will stop at (end)
