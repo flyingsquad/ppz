@@ -1,15 +1,3 @@
-2026/12/31-16:05:30.306 2b6c Recovering log #60
-2026/12/31-16:05:30.309 2b6c Level-0 table #64: started
-2026/12/31-16:05:30.316 2b6c Level-0 table #64: 1102594 bytes OK
-2026/12/31-16:05:30.319 2b6c Delete type=0 #60
-2026/12/31-16:05:30.320 2b6c Delete type=3 #56
-2026/12/31-16:05:30.748 5460 Compacting 1@0 + 1@1 files
-2026/12/31-16:05:30.755 5460 Generated table #66@0: 479 keys, 533295 bytes
-2026/12/31-16:05:30.755 5460 Compacted 1@0 + 1@1 files => 533295 bytes
-2026/12/31-16:05:30.756 5460 compacted to: files[ 0 1 0 0 0 0 0 ]
-2026/12/31-16:05:30.756 5460 Delete type=2 #62
-2026/12/31-16:05:30.756 5460 Delete type=2 #64
-2026/12/31-16:05:36.070 5460 Level-0 table #68: started
-2026/12/31-16:05:36.070 5460 Level-0 table #68: 0 bytes OK
-2026/12/31-16:05:36.070 5460 Delete type=0 #65
-2026/12/31-16:05:36.074 5460 Manual compaction at level-0 from '!actors!35Uj1JFeQ5jePvXs' @ 72057594037927935 : 1 .. '!actors.items.effects!oul5nmGcubNTVFfJ.kXez1WkpA7BkdPeZ.7e49iewdr0t67N0R' @ 0 : 0; will stop at (end)
+2026/12/31-17:34:30.432 ed8 Recovering log #67
+2026/12/31-17:34:30.432 ed8 Delete type=0 #67
+2026/12/31-17:34:30.432 ed8 Delete type=3 #63

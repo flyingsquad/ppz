@@ -1,20 +1,15 @@
-2026/12/31-07:41:16.624 5588 Recovering log #54
-2026/12/31-07:41:16.624 5588 Level-0 table #57: started
-2026/12/31-07:41:16.641 5588 Level-0 table #57: 829666 bytes OK
-2026/12/31-07:41:16.646 5588 Delete type=0 #54
-2026/12/31-07:41:16.647 5588 Delete type=3 #52
-2026/12/31-07:41:17.166 53ec Compacting 1@0 + 1@1 files
-2026/12/31-07:41:17.175 53ec Generated table #59@0: 389 keys, 433127 bytes
-2026/12/31-07:41:17.175 53ec Compacted 1@0 + 1@1 files => 433127 bytes
-2026/12/31-07:41:17.175 53ec compacted to: files[ 0 1 0 0 0 0 0 ]
-2026/12/31-07:41:17.175 53ec Delete type=2 #55
-2026/12/31-07:41:17.175 53ec Delete type=2 #57
-2026/12/31-11:48:09.602 53ec Level-0 table #61: started
-2026/12/31-11:48:09.617 53ec Level-0 table #61: 1999449 bytes OK
-2026/12/31-11:48:09.618 53ec Delete type=0 #58
-2026/12/31-11:55:38.323 53ec Compacting 1@0 + 1@1 files
-2026/12/31-11:55:38.343 53ec Generated table #62@0: 451 keys, 503154 bytes
-2026/12/31-11:55:38.343 53ec Compacted 1@0 + 1@1 files => 503154 bytes
-2026/12/31-11:55:38.343 53ec compacted to: files[ 0 1 0 0 0 0 0 ]
-2026/12/31-11:55:38.343 53ec Delete type=2 #59
-2026/12/31-11:55:38.344 53ec Delete type=2 #61
+2026/12/31-16:05:30.306 2b6c Recovering log #60
+2026/12/31-16:05:30.309 2b6c Level-0 table #64: started
+2026/12/31-16:05:30.316 2b6c Level-0 table #64: 1102594 bytes OK
+2026/12/31-16:05:30.319 2b6c Delete type=0 #60
+2026/12/31-16:05:30.320 2b6c Delete type=3 #56
+2026/12/31-16:05:30.748 5460 Compacting 1@0 + 1@1 files
+2026/12/31-16:05:30.755 5460 Generated table #66@0: 479 keys, 533295 bytes
+2026/12/31-16:05:30.755 5460 Compacted 1@0 + 1@1 files => 533295 bytes
+2026/12/31-16:05:30.756 5460 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/31-16:05:30.756 5460 Delete type=2 #62
+2026/12/31-16:05:30.756 5460 Delete type=2 #64
+2026/12/31-16:05:36.070 5460 Level-0 table #68: started
+2026/12/31-16:05:36.070 5460 Level-0 table #68: 0 bytes OK
+2026/12/31-16:05:36.070 5460 Delete type=0 #65
+2026/12/31-16:05:36.074 5460 Manual compaction at level-0 from '!actors!35Uj1JFeQ5jePvXs' @ 72057594037927935 : 1 .. '!actors.items.effects!oul5nmGcubNTVFfJ.kXez1WkpA7BkdPeZ.7e49iewdr0t67N0R' @ 0 : 0; will stop at (end)
